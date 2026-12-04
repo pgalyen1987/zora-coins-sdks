@@ -11,3 +11,6 @@ __pycache__/
 build-asan/
 typescript/dist/
 dotnet/artifacts/
+
+# NuGet build output
+dotnet/out/
